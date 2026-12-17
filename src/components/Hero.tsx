@@ -1,7 +1,7 @@
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import { BUSINESS } from '../config';
 
 interface HeroProps {
   onBook: () => void;
@@ -11,6 +11,7 @@ const container = {
   hidden: { opacity: 0 },
   show: { opacity: 1, transition: { staggerChildren: 0.15 } },
 };
+
 const item = {
   hidden: { opacity: 0, y: 30 },
   show: { opacity: 1, y: 0, transition: { duration: 0.8 } },
@@ -20,9 +21,8 @@ export const Hero: React.FC<HeroProps> = ({ onBook }) => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-ivory">
       <div className="absolute inset-0 z-0">
-        {/* Local K-Luxe design-gallery hero image */}
         <img
-          src=`${import.meta.env.BASE_URL}images/living-double-height-green.png`
+          src={`${import.meta.env.BASE_URL}images/living-double-height-green.png`}
           alt="Contemporary luxury interior living space"
           className="w-full h-full object-cover object-center"
           loading="eager"
