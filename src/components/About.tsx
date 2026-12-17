@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { SmartImage } from './SmartImage';
@@ -10,7 +11,7 @@ export const About: React.FC = () => {
           <div className="lg:col-span-6 relative order-2 lg:order-1">
             <div className="relative shadow-luxe overflow-hidden border border-emerald/20 rounded-lg">
               <SmartImage
-                src=`${import.meta.env.BASE_URL}images/living-room-feature-wall.png`
+                src={`${import.meta.env.BASE_URL}images/living-room-feature-wall.png`}
                 alt="Contemporary interior with elegant finishes"
                 className="h-[480px] w-full"
                 imgClassName="hover:scale-103 transition-transform duration-700"
@@ -18,7 +19,7 @@ export const About: React.FC = () => {
             </div>
             <div className="absolute -bottom-10 -right-6 hidden lg:block w-64 border-4 border-ivory shadow-luxe overflow-hidden">
               <SmartImage
-                src=`${import.meta.env.BASE_URL}images/curtain-feature-room.png`
+                src={`${import.meta.env.BASE_URL}images/curtain-feature-room.png`}
                 alt="Interior detail shot"
                 className="h-56 w-full"
               />
@@ -56,3 +57,4 @@ export const About: React.FC = () => {
     </section>
   );
 };
+
