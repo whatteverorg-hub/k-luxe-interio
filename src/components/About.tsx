@@ -1,6 +1,5 @@
 
 import React from 'react';
-import { motion } from 'framer-motion';
 import { SmartImage } from './SmartImage';
 
 export const About: React.FC = () => {
